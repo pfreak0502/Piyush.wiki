@@ -1,5 +1,6 @@
 <html>
-<head>
+
+<body>
 <script type="text/javascript">
     (function(p,u,s,h){
         p._pcq=p._pcq||[];
@@ -12,8 +13,6 @@
         h.parentNode.insertBefore(s,h);
     })(window,document);
 </script>
-</head>
-<body>
 <br>
 <p><h> Welcome to Football World </h><p>
 <ol>
