@@ -1,8 +1,5 @@
 <html>
-<title>Football</title>
-<head> 
 
-</head>
 <body>
 
 <br>
