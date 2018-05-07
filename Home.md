@@ -1,7 +1,5 @@
 <html>
-<head> 
-<title> This is a test site </title>
-</head>
+
 <body>
 <br>
 <p><h> Welcome to Football World </h><p>
