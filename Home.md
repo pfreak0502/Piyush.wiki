@@ -12,7 +12,7 @@
         h.parentNode.insertBefore(s,h);
     })(window,document);
 </script>
-<head>
+</head>
 <body>
 <br>
 <p><h> Welcome to Football World </h><p>
